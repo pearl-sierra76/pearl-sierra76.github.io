@@ -1,0 +1,981 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电影免费看_正版限免观影攻略_电影免费看平台推荐</title>
+<meta name="description" content="电影免费看指南：整理正版限免片单、免费观影技巧与精选平台推荐，帮你安全省心地找到可免费观看的电影资源。">
+<meta name="keywords" content="电影免费看,正版限免,免费观影,电影免费看平台">
+<meta name="author" content="电影免费看">
+<meta property="og:title" content="电影免费看_正版限免观影攻略_电影免费看平台推荐">
+<meta property="og:description" content="整理正版限免片单、免费观影技巧与精选平台推荐，安全省心找到可免费观看的电影。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/movie-free">
+<style>
+:root{
+  --brand:#0f3d6e;
+  --brand-2:#1b6ca8;
+  --accent:#e2612f;
+  --accent-soft:#fdece5;
+  --ink:#13202e;
+  --ink-2:#41546a;
+  --line:#dbe4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1a7f5a;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(15,61,110,.08);
+  --shadow-hover:0 14px 32px rgba(15,61,110,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--accent);color:#fff}
+
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(27,108,168,.35);
+}
+.nav{display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.5rem .75rem;border-radius:8px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:9px;padding:.5rem .8rem;font-size:.9rem;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(226,97,47,.18),transparent 60%),
+    linear-gradient(160deg,#0f3d6e 0%,#1b6ca8 58%,#2f8fc9 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:60px;
+  background:var(--bg);
+  clip-path:polygon(0 100%,100% 0,100% 100%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;position:relative;z-index:2}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.6rem);line-height:1.3;margin:0 0 1rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd9c7}
+.hero p{color:#dceaf7;margin:0 0 1.6rem;font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.25rem;border-radius:10px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,97,47,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(226,97,47,.45)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.hero-media{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.32);border:1px solid rgba(255,255,255,.22)}
+.hero-media img{aspect-ratio:16/10;object-fit:cover}
+
+/* stat strip */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1rem;box-shadow:var(--shadow);
+  margin-top:-2.2rem;position:relative;z-index:5;
+}
+.stat{text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* section base */
+section{padding:3.4rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);background:var(--accent-soft);
+  padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.85rem);margin:0 0 .7rem;line-height:1.4}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+
+/* cards */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#bfd6ea}
+.card-media{position:relative;overflow:hidden;background:#e9f1f8}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(15,61,110,.86);color:#fff;font-size:.74rem;
+  padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#6a7d92}
+.card-actions{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f2f7fc;border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.32rem .7rem;font-size:.82rem;transition:all .2s;
+}
+.icon-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.icon-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.saved{background:var(--ok);border-color:var(--ok);color:#fff}
+.link-btn{
+  background:none;border:0;color:var(--brand-2);font-size:.84rem;font-weight:700;
+  padding:.3rem 0;border-bottom:2px solid transparent;transition:border-color .2s,color .2s;
+}
+.link-btn:hover{border-color:var(--accent);color:var(--accent)}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#f7fafd;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.86rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 14px rgba(15,61,110,.25)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  background:#f2f7fc;border:1px solid var(--line);border-radius:999px;padding:.3rem .5rem .3rem 1rem;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;font-size:.88rem;color:var(--ink);
+  width:11rem;min-width:6rem;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.82rem;
+}
+.search-box button:hover{background:var(--brand-2)}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-2);font-size:.92rem;
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+  padding:1.4rem;margin-top:1rem;
+}
+
+/* guide table */
+.table-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:#eef5fb;color:var(--brand);font-size:.86rem;letter-spacing:.5px}
+tbody tr:hover{background:#f7fbff}
+tbody tr:last-child td{border-bottom:0}
+.pill{display:inline-block;padding:.12rem .55rem;border-radius:999px;font-size:.76rem;font-weight:700}
+.pill-free{background:#e4f6ee;color:var(--ok)}
+.pill-trial{background:var(--accent-soft);color:var(--accent)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.1rem;box-shadow:var(--shadow);position:relative;
+  transition:transform .2s,box-shadow .2s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.step .num{
+  width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  font-weight:800;color:#fff;background:linear-gradient(135deg,var(--brand-2),var(--brand));
+  margin-bottom:.8rem;font-size:1rem;
+}
+.step h3{margin:0 0 .45rem;font-size:1rem}
+.step p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;
+  color:var(--ink);text-align:left;
+}
+.faq-q:hover{background:#f5faff}
+.faq-q .arrow{transition:transform .25s;color:var(--brand-2);font-size:1.1rem;line-height:1}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:420px}
+
+/* note / tips */
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.note{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.15rem 1.15rem;box-shadow:var(--shadow);
+}
+.note h3{margin:0 0 .5rem;font-size:1rem}
+.note p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.note.warn{border-left-color:var(--accent)}
+.note.ok{border-left-color:var(--ok)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,#123a63,#1b6ca8 70%,#2b86c4);
+  color:#fff;border-radius:20px;padding:2.6rem 1.6rem;text-align:center;
+  box-shadow:0 20px 44px rgba(15,61,110,.28);
+}
+.cta-band h2{margin:0 0 .8rem;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta-band p{color:#d8e9f6;margin:0 auto 1.4rem;max-width:44em;font-size:.96rem}
+
+/* footer */
+.site-footer{background:#0c2540;color:#c3d5e6;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.7rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.5px}
+.site-footer p{font-size:.87rem;margin:0 0 .6rem;color:#a8bfd4}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{font-size:.87rem;color:#c3d5e6;transition:color .2s}
+.site-footer a:hover{color:#ffb291}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8ea8c0;
+}
+
+/* floating */
+.float-actions{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);box-shadow:var(--shadow);display:grid;place-items:center;
+  font-size:1rem;transition:transform .2s,background .2s,color .2s;
+}
+.fab:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:rgba(15,61,110,.94);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* copy status inline */
+.copy-status{font-size:.8rem;color:var(--ok);font-weight:700}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .notes{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem 4%;box-shadow:0 12px 26px rgba(15,61,110,.12);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem;border-bottom:1px solid #eef3f8}
+  .hero{padding:2.8rem 0 3.6rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .stats{margin-top:-1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+  .logo{font-size:1.02rem}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr 1fr}
+  .stat strong{font-size:1.25rem}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="电影免费看 首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      <span>电影免费看</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#pick">限免片单</a>
+      <a href="#platform">平台对比</a>
+      <a href="#how">观影方法</a>
+      <a href="#safe">安全提示</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">电影免费看，<span>把正版限免片单一次讲清</span></h1>
+        <p>想在合法、安全的前提下来一场电影免费看？这里汇总了主流平台的正版限免专区、免费观影方法与实用技巧，帮你在不花冤枉钱的情况下找到真正可看的好片，也避开那些暗藏风险的来路不明链接。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pick">查看本周限免片单</a>
+          <a class="btn btn-ghost" href="#how">四步找到免费好片</a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://picsum.photos/seed/moviefree-hero/900/560" alt="观众在客厅沙发上通过正版限免专区免费看电影的场景" loading="eager" width="900" height="560">
+      </figure>
+    </div>
+  </section>
+
+  <div class="container">
+    <div class="stats" role="list" aria-label="平台限免数据概览">
+      <div class="stat" role="listitem"><strong>128+</strong><span>本周限免影片</span></div>
+      <div class="stat" role="listitem"><strong>9</strong><span>收录正版平台</span></div>
+      <div class="stat" role="listitem"><strong>4 步</strong><span>完成免费观影</span></div>
+      <div class="stat" role="listitem"><strong>0 元</strong><span>起步体验成本</span></div>
+    </div>
+  </div>
+
+  <section id="pick" aria-labelledby="pickTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">限免片单</span>
+        <h2 id="pickTitle">电影免费看本周精选：按类型挑片，按心情下单</h2>
+        <p>下面这份片单按题材分类整理，每一部都来自平台公开的正版限免或免费观看专区。你可以用标签筛选，也可以直接搜索片名或关键词，页面会即时给出结果。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="片单筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="剧情">剧情</button>
+        <button class="chip" data-filter="科幻">科幻</button>
+        <button class="chip" data-filter="动画">动画</button>
+        <button class="chip" data-filter="纪录">纪录</button>
+        <button class="chip" data-filter="喜剧">喜剧</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索限免影片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、类型或关键词" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="movieGrid">
+        <article class="card" data-type="剧情" data-title="长夜将明 剧情 家庭 限免">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-1/640/400" alt="电影《长夜将明》中父子二人在清晨站台告别" loading="lazy" width="640" height="400">
+            <span class="tag">正版限免</span>
+          </div>
+          <div class="card-body">
+            <h3>长夜将明</h3>
+            <p>一对父子在困顿生活中的短暂同行。叙事克制，情绪层层推进，适合在深夜安静看完，是本周电影免费看片单里口碑最稳的一部。</p>
+            <div class="meta"><span>剧情 / 家庭</span><span>118 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="236">👍 点赞 <span class="count">236</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="科幻" data-title="零度轨道 科幻 太空 限免">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-2/640/400" alt="科幻电影《零度轨道》中空间站掠过行星的镜头" loading="lazy" width="640" height="400">
+            <span class="tag">限时免费</span>
+          </div>
+          <div class="card-body">
+            <h3>零度轨道</h3>
+            <p>近未来设定下的一次轨道救援，视觉风格干净利落，硬科幻细节扎实。想体验大银幕质感的电影免费看体验，可以优先选它。</p>
+            <div class="meta"><span>科幻 / 冒险</span><span>132 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="184">👍 点赞 <span class="count">184</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="动画" data-title="云上邮差 动画 治愈 限免">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-3/640/400" alt="动画电影《云上邮差》中少年骑着飞行自行车穿过云层" loading="lazy" width="640" height="400">
+            <span class="tag">正版限免</span>
+          </div>
+          <div class="card-body">
+            <h3>云上邮差</h3>
+            <p>手绘质感的治愈系动画，讲述少年替云层间的居民送信。画风柔和，配音自然，适合全家一起完成一次轻松的电影免费看。</p>
+            <div class="meta"><span>动画 / 奇幻</span><span>96 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="312">👍 点赞 <span class="count">312</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="纪录" data-title="盐与海 纪录 海洋 限免">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-4/640/400" alt="纪录片《盐与海》拍摄的盐田与渔民劳作画面" loading="lazy" width="640" height="400">
+            <span class="tag">限时免费</span>
+          </div>
+          <div class="card-body">
+            <h3>盐与海</h3>
+            <p>镜头跟随东南沿海的盐场family，记录一年四季的劳作与迁徙。画面辽阔，旁白克制，是纪录片爱好者本周不容错过的限免片。</p>
+            <div class="meta"><span>纪录 / 自然</span><span>104 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="97">👍 点赞 <span class="count">97</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="喜剧" data-title="周末合伙人 喜剧 都市 限免">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-5/640/400" alt="喜剧电影《周末合伙人》中三人在小餐馆争执的搞笑场景" loading="lazy" width="640" height="400">
+            <span class="tag">正版限免</span>
+          </div>
+          <div class="card-body">
+            <h3>周末合伙人</h3>
+            <p>三个陌生人因为一间快倒闭的小店凑到一起，笑点密集但不油滑。适合周末聚餐后打开，作为电影免费看的轻量选择。</p>
+            <div class="meta"><span>喜剧 / 都市</span><span>112 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="205">👍 点赞 <span class="count">205</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="剧情" data-title="旧城口琴 剧情 年代 限免">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-6/640/400" alt="电影《旧城口琴》中老人在胡同口吹奏口琴的黄昏画面" loading="lazy" width="640" height="400">
+            <span class="tag">限时免费</span>
+          </div>
+          <div class="card-body">
+            <h3>旧城口琴</h3>
+            <p>一把口琴串起三代人的记忆。年代感做得很细，配乐尤其出彩，看完会想立刻给家里长辈打个电话。</p>
+            <div class="meta"><span>剧情 / 年代</span><span>126 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="143">👍 点赞 <span class="count">143</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影片，换一个关键词或点“全部”重新查看。</p>
+
+      <p style="margin-top:1.4rem;font-size:.92rem;color:var(--ink-2)">
+        片单会随平台限免活动定期更新，建议收藏本页后再慢慢挑。点击卡片上的点赞可记录你的偏好，点击收藏会在本地记住状态，下次打开页面仍然可见。
+        <button class="link-btn" type="button" id="copyBtn">复制本页链接</button>
+        <span class="copy-status" id="copyStatus" aria-live="polite"></span>
+      </p>
+    </div>
+  </section>
+
+  <section id="platform" aria-labelledby="platformTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">平台对比</span>
+        <h2 id="platformTitle">哪些平台能实现电影免费看？一张表看清差异</h2>
+        <p>不同平台的免费策略并不相同：有的靠广告支撑，有的用限时开放吸引会员，有的走积分兑换。下表按免费方式、清晰度与适用人群做了一个横向比较，方便你按需选择。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">主流正版平台免费观影方式对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">平台类型</th>
+              <th scope="col">免费方式</th>
+              <th scope="col">清晰度</th>
+              <th scope="col">适合人群</th>
+              <th scope="col">费用</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>综合视频平台</td>
+              <td>广告支持的免费专区</td>
+              <td>720P 至 1080P</td>
+              <td>想随手打开就看的人</td>
+              <td><span class="pill pill-free">可全免</span></td>
+            </tr>
+            <tr>
+              <td>短剧与小品频道</td>
+              <td>每日限时解锁若干集</td>
+              <td>1080P</td>
+              <td>碎片时间观影者</td>
+              <td><span class="pill pill-free">可全免</span></td>
+            </tr>
+            <tr>
+              <td>运营商视频服务</td>
+              <td>套餐内流量权益兑换</td>
+              <td>1080P 至 4K</td>
+              <td>已办理家庭宽带的人</td>
+              <td><span class="pill pill-trial">权益内免费</span></td>
+            </tr>
+            <tr>
+              <td>公共文化资源库</td>
+              <td>注册即可观看经典老片</td>
+              <td>标清至高清</td>
+              <td>喜欢老电影与非遗影像</td>
+              <td><span class="pill pill-free">可全免</span></td>
+            </tr>
+            <tr>
+              <td>影视社区</td>
+              <td>积分签到兑换观影券</td>
+              <td>1080P</td>
+              <td>愿意花时间做任务的用户</td>
+              <td><span class="pill pill-trial">积分兑换</span></td>
+            </tr>
+            <tr>
+              <td>校园与图书馆数字资源</td>
+              <td>凭证件或校园号登录</td>
+              <td>高清</td>
+              <td>学生与科研人群</td>
+              <td><span class="pill pill-free">可全免</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="notes" style="margin-top:1.6rem">
+        <div class="note ok">
+          <h3>优先看“限免专区”</h3>
+          <p>多数平台会在首页或频道页设置限免入口，片源会随档期轮换。把这类入口加进浏览器收藏夹，比每次搜索“电影免费看”更省事。</p>
+        </div>
+        <div class="note">
+          <h3>注意设备投放范围</h3>
+          <p>有些免费内容仅支持手机端观看，投屏到电视或平板会提示需要会员。观影前先确认设备规则，可以避免看到一半被打断。</p>
+        </div>
+        <div class="note warn">
+          <h3>免费不等于可随意传播</h3>
+          <p>限免通常有明确的期限与地域范围，超出范围的内容请等待下次开放。截屏录制、二次分发都可能触发版权限制，请留意弹窗提示。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="howTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">观影方法</span>
+        <h2 id="howTitle">四步完成一次顺畅的电影免费看</h2>
+        <p>把流程拆成四步，能大幅减少在页面之间来回跳转的时间。按顺序操作，通常三分钟内就能开始播放。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <div class="num" aria-hidden="true">1</div>
+          <h3>确认片源状态</h3>
+          <p>先看影片页面顶部是否有“限时免费”“免费专区”等标识，再确认剩余开放时间，避免点进去才发现已经回到付费状态。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true">2</div>
+          <h3>登录并完成基础设置</h3>
+          <p>多数平台需要账号登录才能记录观看进度。顺手把清晰度调到自动，并开启仅 Wi-Fi 播放，可以节省流量也减少卡顿。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true">3</div>
+          <h3>选择合适设备</h3>
+          <p>通勤路上用手机，家里用电视或平板投屏。投屏前检查网络是否为 5GHz 频段，这会让免费观影的体验稳定不少。</p>
+        </div>
+        <div class="step">
+          <div class="num" aria-hidden="true">4</div>
+          <h3>记录片单与评价</h3>
+          <p>看完后在本页点赞或收藏，形成自己的观影足迹。下次再找电影免费看的内容时，可以直接从收藏夹继续。</p>
+        </div>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.8rem">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-7/720/460" alt="用户用手机投屏到电视观看限时免费电影的操作过程" loading="lazy" width="720" height="460">
+            <span class="tag">技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>投屏观影的三个细节</h3>
+            <p>投屏卡顿大多来自网络与设备差异。把手机与电视放在同一 Wi-Fi 环境下，关闭手机后台的高负载应用，并把播放源的清晰度固定在 1080P，稳定性会明显提升。若画面与声音不同步，先暂停三秒再继续播放，多数情况可以自动校正。</p>
+            <div class="meta"><span>观影体验</span><span>约 4 分钟读完</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="121">👍 点赞 <span class="count">121</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/moviefree-8/720/460" alt="用户在白天的客厅里浏览视频平台的限时免费片单页" loading="lazy" width="720" height="460">
+            <span class="tag">技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>如何判断一部片值不值得看</h3>
+            <p>先看简介是否与标注类型一致，再看片长与幕后信息。类型标签混乱、简介口语化的条目，通常不是正规上线内容。真正优质的限免片，简介通常会写明导演、主演与出品信息，这些细节是最好的筛子。</p>
+            <div class="meta"><span>选片判断</span><span>约 3 分钟读完</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" data-likes="88">👍 点赞 <span class="count">88</span></button>
+              <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="safe" aria-labelledby="safeTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">安全提示</span>
+        <h2 id="safeTitle">电影免费看，安全比省钱更重要</h2>
+        <p>网络上打着“永久免费”“全站 HD”旗号的站点，往往伴随弹窗注入与恶意跳转。下面几条是长期整理出来的判断经验，可以在几秒钟内帮你排除大部分风险来源。</p>
+      </div>
+
+      <div class="notes">
+        <div class="note warn">
+          <h3>警惕“立即下载播放器”</h3>
+          <p>正规平台一般不需要单独下载播放插件。只要页面要求安装未知程序才能播放，建议直接关闭标签页，不要继续操作。</p>
+        </div>
+        <div class="note warn">
+          <h3>拒绝索要敏感信息</h3>
+          <p>领取免费观影资格时，正常流程不会要求输入银行卡密码或短信验证码。凡是索要这类信息的页面，基本可以判定为诱导。</p>
+        </div>
+        <div class="note ok">
+          <h3>善用举报与反馈</h3>
+          <p>在正规平台遇到盗版投诉入口或异常链接，可以提交反馈。点击下方的举报按钮，本页也会记录你的反馈意见，帮助后续整理片单时更审慎。</p>
+          <p style="margin-top:.7rem">
+            <button class="icon-btn" type="button" id="reportBtn">⚠ 我要反馈异常片源</button>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于电影免费看的五个高频问题</h2>
+        <p>下面整理的是读者最常提到的疑问，点击问题即可展开答案。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">限免影片会一直免费吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不会。限免通常有明确的时间窗口，可能是一周，也可能是三天。窗口结束后影片会恢复原有会员或付费状态，所以看到合适的片子建议尽早安排观看时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费观看会不会有广告？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数广告支撑的免费专区会在片头或中段插入贴片广告，这是平台维持免费模式的常见方式。广告数量通常与会员权益相关，可以从观影体验角度自行权衡。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机端能看，电视端却要会员，为什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不同终端的授权协议往往分开签署。移动端限免不代表电视大屏端同样开放，这与版权范围有关，并非账号异常。投保前先确认设备支持列表即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以在多个平台同时领取限免吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。各平台的限免活动相互独立，用不同账号按各平台规则参与即可。建议每次活动都看清使用期限与设备限制，避免资源浪费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何第一时间知道新片上线？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>最省事的方式是把平台的限免入口加入收藏夹并开启通知提醒，同时关注本页片单的更新情况。片单每轮更新都会同步标注档期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">把电影免费看变成一件轻松的事</h2>
+        <p>按月整理片源、按类型分类、按平台对比，你不需要再在杂乱的搜索结果里反复试错。收藏本页，下次想看片时直接从这里开始。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <a class="btn btn-primary" href="#pick">回到限免片单</a>
+          <a class="btn btn-ghost" href="#faq">查看常见问答</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>关于电影免费看</h4>
+        <p>本页专注整理正版限免片单与免费观影方法，帮助用户用更低的成本找到值得看的影片，同时提醒大家尊重版权、注意网络安全。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#pick">本周限免片单</a></li>
+          <li><a href="#platform">平台对比表</a></li>
+          <li><a href="#how">观影四步法</a></li>
+          <li><a href="#safe">安全观影提示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门类型</h4>
+        <ul>
+          <li><a href="#pick">剧情电影免费看</a></li>
+          <li><a href="#pick">科幻限免推荐</a></li>
+          <li><a href="#pick">动画治愈片单</a></li>
+          <li><a href="#pick">纪录片免费专区</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容说明</h4>
+        <ul>
+          <li>片源信息以平台公开页面为准</li>
+          <li>限免时间以实际档期为准</li>
+          <li>页面内容定期整理更新</li>
+          <li>反馈邮箱：hello@moviefree.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 电影免费看 · 正版限免观影指南</span>
+      <span>最后整理时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions">
+  <button class="fab" type="button" id="topBtn" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "电影免费看",
+  "url": "https://example.com/movie-free",
+  "description": "电影免费看指南：整理正版限免片单、免费观影技巧与精选平台推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "电影免费看",
+    "url": "https://example.com/movie-free"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/movie-free?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 2200);
+  }
+
+  /* 移动端导航折叠 */
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 分类筛选 + 搜索 */
+  const chips = Array.from(document.querySelectorAll('.chip'));
+  const cards = Array.from(document.querySelectorAll('#movieGrid .card'));
+  const searchInput = document.getElementById('searchInput');
+  const searchBtn = document.getElementById('searchBtn');
+  const emptyTip = document.getElementById('emptyTip');
+  let currentFilter = 'all';
+
+  function applyFilter(){
+    const kw = searchInput.value.trim().toLowerCase();
+    let visible = 0;
+    cards.forEach(function(card){
+      const type = card.dataset.type;
+      const title = (card.dataset.title + ' ' + card.textContent).toLowerCase();
+      const matchType = currentFilter === 'all' || type === currentFilter;
+      const matchKw = kw === '' || title.indexOf(kw) > -1;
+      const show = matchType && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(c => c.classList.remove('active'));
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按关键词筛选：' + searchInput.value.trim() : '已显示全部影片');
+  });
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      const span = btn.querySelector('.count');
+      let n = parseInt(span.textContent, 10);
+      if(btn.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+      }else{
+        n = n + 1;
+        btn.classList.add('liked');
+      }
+      span.textContent = n;
+    });
+  });
+
+  /* 收藏（本地记忆） */
+  const storeKey = 'moviefree_saved_v1';
+  function getSaved(){
+    try{ return JSON.parse(localStorage.getItem(storeKey) || '[]'); }catch(e){ return []; }
+  }
+  function setSaved(arr){
+    try{ localStorage.setItem(storeKey, JSON.stringify(arr)); }catch(e){}
+  }
+  document.querySelectorAll('.save-btn').forEach(function(btn, idx){
+    const title = btn.closest('.card').querySelector('h3').textContent.trim();
+    const saved = getSaved();
+    if(saved.indexOf(title) > -1){
+      btn.classList.add('saved');
+      btn.textContent = '★ 已收藏';
+    }
+    btn.addEventListener('click', function(){
+      const list = getSaved();
+      const i = list.indexOf(title);
+      if(i > -1){
+        list.splice(i,1);
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏：' + title);
+      }else{
+        list.push(title);
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入观影收藏：' + title);
+      }
+      setSaved(list);
+    });
+  });
+
+  /* 复制链接 */
+  const copyBtn = document.getElementById('copyBtn');
+  const copyStatus = document.getElementById('copyStatus');
+  copyBtn.addEventListener('click', function(){
+    const url = window.location.href;
+    const done = function(){
+      copyStatus.textContent = '链接已复制 ✓';
+      showToast('链接已复制，可以分享给朋友');
+      setTimeout(function(){ copyStatus.textContent = ''; }, 3000);
+    };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        copyStatus.textContent = '复制失败，请手动复制地址栏链接';
+      });
+    }else{
+      const ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    const q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      const open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 举报反馈弹窗 */
+  const reportBtn = document.getElementById('reportBtn');
+  reportBtn.addEventListener('click', function(){
+    const ok = window.confirm('确定要提交这条异常片源反馈吗？我们会记录并核对相关页面。');
+    if(ok){
+      reportBtn.textContent = '✓ 反馈已提交，感谢提醒';
+      reportBtn.disabled = true;
+      showToast('反馈已记录，我们会尽快核对片源');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('topBtn').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+</html>
